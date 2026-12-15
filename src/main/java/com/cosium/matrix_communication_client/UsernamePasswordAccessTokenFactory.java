@@ -10,15 +10,14 @@ class UsernamePasswordAccessTokenFactory implements AccessTokenFactory {
   public UsernamePasswordAccessTokenFactory(
       Lazy<MatrixUnprotectedApi> api, String username, String password) {
     accessToken =
-        Lazy.of(
-            () ->
-                api.get()
-                    .login(
-                        new LoginInput(
-                            "m.login.password",
-                            new LoginInput.Identifier("m.id.user", username),
-                            password))
-                    .accessToken());
+        Lazy.of(() ->
+            api.get()
+                .login(
+                    new LoginInput(
+                        "m.login.password",
+                        new LoginInput.Identifier("m.id.user", username),
+                        password))
+                .accessToken());
   }
 
   @Override
