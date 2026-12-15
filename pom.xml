@@ -3,27 +3,28 @@
   <parent>
     <groupId>com.cosium.maven_oss</groupId>
     <artifactId>maven-oss</artifactId>
-    <version>1.6</version>
+    <version>1.7</version>
   </parent>
   <groupId>com.cosium.matrix_communication_client</groupId>
   <artifactId>matrix-communication-client</artifactId>
+  <name>Matrix Communication Client</name>
   <version>1.10-SNAPSHOT</version>
 
   <properties>
     <maven.compiler.source>11</maven.compiler.source>
     <maven.compiler.target>11</maven.compiler.target>
 
-    <slf4j.version>2.0.18</slf4j.version>
-    <jackson.version>2.22.1</jackson.version>
+    <slf4j.version>2.0.20</slf4j.version>
+    <jackson.version>2.23.0</jackson.version>
 
-    <synapse-junit-extension.version>1.3</synapse-junit-extension.version>
-    <logback-classic.version>1.6.1</logback-classic.version>
+    <synapse-junit-extension.version>1.4</synapse-junit-extension.version>
+    <logback-classic.version>1.6.8</logback-classic.version>
     <commons-codec.version>1.13</commons-codec.version>
     <commons-lang3.version>3.12.0</commons-lang3.version>
     <junit.version>6.1.3</junit.version>
     <assertj.version>3.27.7</assertj.version>
 
-    <git-code-format-maven-plugin.version>6.0</git-code-format-maven-plugin.version>
+    <git-code-format-maven-plugin.version>6.2</git-code-format-maven-plugin.version>
   </properties>
 
   <dependencyManagement>
